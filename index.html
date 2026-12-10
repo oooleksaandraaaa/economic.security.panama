@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Економічна безпека Панами | Головна</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">Економічна безпека</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню" aria-expanded="false">&#9776;</button>
+            <nav class="main-nav" id="mainNav" aria-label="Головна навігація">
+                <a href="index.html" class="nav-link active">Про автора</a>
+                <a href="analysis.html" class="nav-link">Аналіз Панами</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <section class="profile-hero-card">
+            <div class="profile-badge">ПЕРСОНАЛЬНА СТОРІНКА-ВІЗИТІВКА</div>
+            <h1>Вільчинська Олександра Володимирівна</h1>
+            <p class="profile-role">Студентка 1 курсу бакалаврату &middot; Спеціальність «Міжнародні відносини та економічна дипломатія»</p>
+        </section>
+
+        <section class="profile-card">
+            <h2>Освіта та академічний профіль</h2>
+            <div class="profile-rows">
+                <div class="profile-row">
+                    <span class="row-label">ЗАКЛАД ВИЩОЇ ОСВІТИ:</span>
+                    <span class="row-value">Державний торговельно-економічний університет (ДТЕУ)</span>
+                </div>
+                <div class="profile-row">
+                    <span class="row-label">ФАКУЛЬТЕТ:</span>
+                    <span class="row-value">Факультет міжнародної торгівлі та права (ФМТП)</span>
+                </div>
+                <div class="profile-row">
+                    <span class="row-label">СПЕЦІАЛЬНІСТЬ:</span>
+                    <span class="row-value">Міжнародні відносини та економічна дипломатія</span>
+                </div>
+                <div class="profile-row">
+                    <span class="row-label">КУРС ТА ГРУПА:</span>
+                    <span class="row-value">1 курс, група 23</span>
+                </div>
+                <div class="profile-row">
+                    <span class="row-label">ЕЛЕКТРОННА ПОШТА:</span>
+                    <span class="row-value"><a href="mailto:vilchinskasasha@gmail.com" class="email-link">vilchinskasasha@gmail.com</a></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="profile-card">
+            <h2>Коротка інформація про себе</h2>
+            <p class="bio-text">Здобуваю вищу освіту у сфері міжнародних відносин та економічної дипломатії. Захоплююся аналізом глобальних макроекономічних процесів, трансформацією світових ринків та механізмами захисту національних економічних інтересів у період геоекономічної турбулентності.</p>
+            <p class="bio-text">У навчанні поєдную системний підхід до обробки статистичних даних, вільне володіння англійською мовою та навички аргументованої аналітичної презентації результатів досліджень.</p>
+        </section>
+
+        <section class="profile-card">
+            <h2>Професійні та наукові інтереси</h2>
+            <div class="interest-stack">
+                <div class="interest-item">
+                    <h3>Економічна безпека держави</h3>
+                    <p>Оцінювання макроекономічної стійкості, боргової, соціальної та інноваційної безпеки країн світу.</p>
+                </div>
+                <div class="interest-item">
+                    <h3>Економічна дипломатія</h3>
+                    <p>Інструменти просування національного експорту, залучення іноземних інвестицій та міжнародна торговельна політика.</p>
+                </div>
+                <div class="interest-item">
+                    <h3>Макроекономічний і геоекономічний аналіз</h3>
+                    <p>Дослідження динаміки торгівлі, боргового навантаження та ролі транспортно-логістичних хабів із застосуванням кількісних методів.</p>
+                </div>
+                <div class="interest-item">
+                    <h3>Міжнародні ринки та регіональна аналітика</h3>
+                    <p>Аналіз структурних зрушень, зовнішньоекономічної збалансованості та чинників стійкості окремих держав і регіонів.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-card">
+            <p>Ознайомтеся з результатами аналітичного дослідження економічної безпеки Республіки Панама за 2015–2024 роки.</p>
+            <a href="analysis.html" class="btn btn-primary">Перейти до аналізу Панами &rarr;</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Вільчинська Олександра Володимирівна. Державний торговельно-економічний університет (група 23).</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        if (menuToggle && mainNav) {
+            menuToggle.addEventListener('click', () => {
+                const isOpen = mainNav.classList.toggle('open');
+                menuToggle.setAttribute('aria-expanded', isOpen);
+            });
+        }
+    </script>
+</body>
+</html>
